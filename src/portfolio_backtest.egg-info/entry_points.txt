@@ -1,0 +1,2 @@
+[console_scripts]
+portfolio-backtest = portfolio_backtest.cli:main
